@@ -409,8 +409,7 @@ color: #fff;
 text-transform: uppercase;
 }
 
-.checkbox-wrapper { display: flex; align-items: flex-start; font-size: 0.8rem; color: #bbb; margin-top: 10px; }
-.checkbox-wrapper input { width: 18px; height: 18px; margin-right: 10px; flex-shrink: 0; }
+.consent-text { font-size: 0.8rem; color: #bbb; margin-top: 15px; line-height: 1.4; text-transform: uppercase; }
 
 .form-actions .btn-submit { width: 100%; border-radius: 8px; margin-top: 20px; }
 
@@ -769,7 +768,7 @@ body { padding-top: 110px; }
 
 <div class="form-group">
 <label>Навчальний заклад / студія / організація</label>
-<input type="text" name="Заклад">
+<input type="text" name="Заклад" required>
 </div>
 
 <div class="form-group">
@@ -841,7 +840,7 @@ body { padding-top: 110px; }
 
 <div class="form-group">
 <label>Автор постановки</label>
-<input type="text" name="Автор постановки">
+<input type="text" name="Автор постановки" required>
 </div>
 
 <div class="form-group">
@@ -856,7 +855,7 @@ body { padding-top: 110px; }
 
 <div class="form-group">
 <label>Електронна пошта</label>
-<input type="email" name="_replyto" required style="text-transform: none;"> </div>
+<input type="email" name="_replyto" style="text-transform: none;"> </div>
 
 <div class="form-group">
 <label>Технічні потреби</label>
@@ -878,10 +877,7 @@ body { padding-top: 110px; }
 <input type="text" name="Фото, відео матеріали для дистанційної форми (посилання)">
 </div>
 
-<div class="checkbox-wrapper">
-<input type="checkbox" id="agree" required>
-<label for="agree">Я ПОГОДЖУЮСЬ З ПОЛОЖЕННЯМ, ОБРОБКОЮ ДАНИХ ТА ПУБЛІЧНОЮ ОФЕРТОЮ</label>
-</div>
+<p class="consent-text">Надсилаючи заявку, учасник погоджується з усіма пунктами положення, обробкою даних та умовами публічної оферти.</p>
 
 <div class="form-actions">
 <input type="hidden" name="_subject" value="НОВА ЗАЯВКА - TC 2026">
@@ -935,8 +931,6 @@ const nomsData = {
 "FREE DANCE (вільна танцювальна композиція)"
   ],
 
-
-
   "вокал": [
     "ЕСТРАДНИЙ ВОКАЛ",
     "НАРОДНИЙ ВОКАЛ",
@@ -966,9 +960,6 @@ const nomsData = {
     "КАМЕРНІ АНСАМБЛІ",
     "ОРКЕСТРИ"
   ],
-
-
-
 
   "ТЕАТРАЛЬНЕ МИСТЕЦТВО": [
     "ХУДОЖНЄ ЧИТАННЯ",
