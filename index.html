@@ -104,7 +104,7 @@ text-transform: uppercase;
 letter-spacing: 3px;
 }
 
-/* === СТИЛЬ СІТКИ ТА МІНІ-БЛОКІВ З ТАЙМЕРАМИ (ОНОВЛЕНО НА 8 КОЛОНОК) === */
+/* === СТИЛЬ СІТКИ ТА МІНІ-БЛОКІВ З ТАЙМЕРАМИ === */
 .festivals-container {
 display: grid;
 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -115,7 +115,7 @@ max-width: 1600px;
 
 @media (min-width: 1200px) {
 .festivals-container {
-grid-template-columns: repeat(8, 1fr);
+grid-template-columns: repeat(5, 1fr);
 }
 }
 
@@ -487,91 +487,10 @@ body { padding-top: 110px; }
 <h1 class="main-title">Art <span>Shift</span></h1>
 <p class="subtitle">Мистецький простір</p>
 
-<!-- Вісім колонок фестивалів з індивідуальними таймерами та кнопками завантаження положень -->
+<!-- П'ять колонок фестивалів з індивідуальними таймерами та кнопками завантаження положень -->
 <div class="festivals-container">
-  
-  <!-- ФЕСТИВАЛЬ 1 (Дніпро) -->
-  <div class="fest-box">
-    <div>
-      <div class="fest-title">TALENTED COUNTRY FEST</div>
-      <div class="fest-desc">Всеукраїнський різножанровий фестиваль-конкурс мистецтв</div>
-      <div class="fest-date">26.09.2026</div>
-      <div class="fest-city">м. Дніпро</div>
-      <a href="TALENTED COUNTRY.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
-    </div>
-    <div class="fest-timer-section">
-      <p class="fest-timer-label">Кінець реєстрації</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="tc1-reg-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="tc1-reg-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="tc1-reg-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="tc1-reg-secs">00</span><small>сек</small></div>
-      </div>
-      <p class="fest-timer-label">До конкурсу</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="tc1-comp-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="tc1-comp-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="tc1-comp-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="tc1-comp-secs">00</span><small>сек</small></div>
-      </div>
-    </div>
-  </div>
 
-  <!-- ФЕСТИВАЛЬ 2 (Житомир Dance) -->
-  <div class="fest-box">
-    <div>
-      <div class="fest-title">VIVA DANCE FEST</div>
-      <div class="fest-desc">Міжнародний хореографічний фестиваль-конкурс мистецтв</div>
-      <div class="fest-date">10.10.2026</div>
-      <div class="fest-city">м. Житомир</div>
-      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
-    </div>
-    <div class="fest-timer-section">
-      <p class="fest-timer-label">Кінець реєстрації</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="vd1-reg-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="vd1-reg-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="vd1-reg-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="vd1-reg-secs">00</span><small>сек</small></div>
-      </div>
-      <p class="fest-timer-label">До конкурсу</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="vd1-comp-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="vd1-comp-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="vd1-comp-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="vd1-comp-secs">00</span><small>сек</small></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ФЕСТИВАЛЬ 3 (Житомир Music) -->
-  <div class="fest-box">
-    <div>
-      <div class="fest-title">VIVA MUSIC FEST</div>
-      <div class="fest-desc">Міжнародний фестиваль-конкурс музичного мистецтва</div>
-      <div class="fest-date">10.10.2026</div>
-      <div class="fest-city">м. Житомир</div>
-      <a href="VIVA MUSIC.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
-    </div>
-    <div class="fest-timer-section">
-      <p class="fest-timer-label">Кінець реєстрації</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="vm1-reg-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="vm1-reg-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="vm1-reg-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="vm1-reg-secs">00</span><small>сек</small></div>
-      </div>
-      <p class="fest-timer-label">До конкурсу</p>
-      <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="vm1-comp-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="vm1-comp-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="vm1-comp-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="vm1-comp-secs">00</span><small>сек</small></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ФЕСТИВАЛЬ 4 (Хмельницький) -->
+  <!-- ФЕСТИВАЛЬ (Хмельницький) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">TALENTED COUNTRY FEST</div>
@@ -598,7 +517,7 @@ body { padding-top: 110px; }
     </div>
   </div>
 
-  <!-- ФЕСТИВАЛЬ 5 (Полтава Dance) -->
+  <!-- ФЕСТИВАЛЬ (Полтава Dance) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">VIVA DANCE FEST</div>
@@ -625,7 +544,7 @@ body { padding-top: 110px; }
     </div>
   </div>
 
-  <!-- ФЕСТИВАЛЬ 6 (Полтава Music) -->
+  <!-- ФЕСТИВАЛЬ (Полтава Music) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">VIVA MUSIC FEST</div>
@@ -652,7 +571,7 @@ body { padding-top: 110px; }
     </div>
   </div>
 
-  <!-- ФЕСТИВАЛЬ 7 (Полтава Dreams) -->
+  <!-- ФЕСТИВАЛЬ (Полтава Dreams) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">DREAMS’ GLOW FEST</div>
@@ -679,7 +598,7 @@ body { padding-top: 110px; }
     </div>
   </div>
 
-  <!-- ФЕСТИВАЛЬ 8 (Кременчук) -->
+  <!-- ФЕСТИВАЛЬ (Кременчук) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">TALENTED COUNTRY FEST</div>
@@ -722,17 +641,7 @@ body { padding-top: 110px; }
 <select name="Оберіть конкурс" required>
 <option value="">-- ОБЕРІТЬ --</option>
 
-<option value=">TALENTED COUNTRY FEST / 26.09.2026 /
-м. Дніпро">TALENTED COUNTRY FEST / 26.09.2026 /
-м. Дніпро</option>
-
-<option value="VIVA DANCE FEST / 10.10.2026 / м. Житомир">VIVA DANCE FEST / 10.10.2026 / м. Житомир</option>
-
-<option value="VIVA MUSIC FEST / 10.10.2026 / м. Житомир">VIVA MUSIC FEST / 10.10.2026 / м. Житомир</option>
-
-<option value="TALENTED COUNTRY FEST / 18.10.2026 /
-м. Хмельницький">TALENTED COUNTRY FEST / 18.10.2026 /
-м. Хмельницький</option>
+<option value="TALENTED COUNTRY FEST / 18.10.2026 / м. Хмельницький">TALENTED COUNTRY FEST / 18.10.2026 / м. Хмельницький</option>
 
 <option value="VIVA DANCE FEST / 07.11.2026 / м. Полтава">VIVA DANCE FEST / 07.11.2026 / м. Полтава</option>
 
@@ -740,9 +649,7 @@ body { padding-top: 110px; }
 
 <option value="DREAMS’ GLOW FEST / 28.11.2026 / м. Полтава">DREAMS’ GLOW FEST / 28.11.2026 / м. Полтава</option>
 
-<option value="TALENTED COUNTRY FEST / 13.02.2027 /
-м. Кременчук">TALENTED COUNTRY FEST / 13.02.2027 /
-м. Кременчук</option>
+<option value="TALENTED COUNTRY FEST / 13.02.2027 / м. Кременчук">TALENTED COUNTRY FEST / 13.02.2027 / м. Кременчук</option>
 </select>
 </div>
 
@@ -885,8 +792,6 @@ body { padding-top: 110px; }
 </div>
 </form>
 </section>
-</div>
-</div>
 
 <footer class="footer">
 <p>&copy; 2026 TALENTED COUNTRY. Всі права захищені.</p>
@@ -1010,45 +915,30 @@ nomSelect.innerHTML = '<option value="">-- СПОЧАТКУ ОБЕРІТЬ ЖА�
 }
 }
 
-// ТАЙМЕРИ ДЛЯ КОЖНОГО З 8 ФЕСТИВАЛІВ
+// ТАЙМЕРИ ДЛЯ ФЕСТИВАЛІВ
 function updateCountdown() {
   const targets = {
-    // 1. TALENTED COUNTRY (Дніпро): Реєстрація 21.09.2026, Фест 26.09.2026
-    tc1: {
-      reg: new Date("September 21, 2026 23:59:59").getTime(),
-      comp: new Date("September 26, 2026 10:00:00").getTime()
-    },
-    // 2. VIVA DANCE (Житомир): Реєстрація 07.10.2026, Фест 10.10.2026
-    vd1: {
-      reg: new Date("October 7, 2026 23:59:59").getTime(),
-      comp: new Date("October 10, 2026 10:00:00").getTime()
-    },
-    // 3. VIVA MUSIC (Житомир): Реєстрація 07.10.2026, Фест 10.11.2026
-    vm1: {
-      reg: new Date("October 7, 2026 23:59:59").getTime(),
-      comp: new Date("October 10, 2026 10:00:00").getTime()
-    },
-    // 4. TALENTED COUNTRY (Хмельницький): Реєстрація 11.10.2026, Фест 18.10.2026
+    // 1. TALENTED COUNTRY (Хмельницький): Реєстрація 11.10.2026, Фест 18.10.2026
     tc2: {
       reg: new Date("October 11, 2026 23:59:59").getTime(),
       comp: new Date("October 18, 2026 10:00:00").getTime()
     },
-    // 5. VIVA DANCE (Полтава): Реєстрація 01.11.2026, Фест 07.11.2026
+    // 2. VIVA DANCE (Полтава): Реєстрація 01.11.2026, Фест 07.11.2026
     vda: {
       reg: new Date("November 1, 2026 23:59:59").getTime(),
       comp: new Date("November 7, 2026 10:00:00").getTime()
     },
-    // 6. VIVA MUSIC (Полтава): Реєстрація 01.11.2026, Фест 07.11.2026
+    // 3. VIVA MUSIC (Полтава): Реєстрація 01.11.2026, Фест 07.11.2026
     vmu: {
       reg: new Date("November 1, 2026 23:59:59").getTime(),
       comp: new Date("November 7, 2026 10:00:00").getTime()
     },
-    // 7. DREAMS’ GLOW (Полтава): Реєстрація 21.11.2026, Фест 28.11.2026
+    // 4. DREAMS’ GLOW (Полтава): Реєстрація 21.11.2026, Фест 28.11.2026
     dg: {
       reg: new Date("November 21, 2026 23:59:59").getTime(),
       comp: new Date("November 28, 2026 10:00:00").getTime()
     },
-    // 8. TALENTED COUNTRY (Кременчук): Реєстрація 06.02.2027, Фест 13.02.2027
+    // 5. TALENTED COUNTRY (Кременчук): Реєстрація 06.02.2027, Фест 13.02.2027
     tc3: {
       reg: new Date("February 6, 2027 23:59:59").getTime(),
       comp: new Date("February 13, 2027 10:00:00").getTime()
@@ -1075,35 +965,23 @@ function updateCountdown() {
   }
 
   setInterval(() => {
-    // 1. Дніпро
-    calculate(targets.tc1.reg, { days: 'tc1-reg-days', hours: 'tc1-reg-hours', mins: 'tc1-reg-mins', secs: 'tc1-reg-secs' });
-    calculate(targets.tc1.comp, { days: 'tc1-comp-days', hours: 'tc1-comp-hours', mins: 'tc1-comp-mins', secs: 'tc1-comp-secs' });
-
-    // 2. Житомир (Dance)
-    calculate(targets.vd1.reg, { days: 'vd1-reg-days', hours: 'vd1-reg-hours', mins: 'vd1-reg-mins', secs: 'vd1-reg-secs' });
-    calculate(targets.vd1.comp, { days: 'vd1-comp-days', hours: 'vd1-comp-hours', mins: 'vd1-comp-mins', secs: 'vd1-comp-secs' });
-
-    // 3. Житомир (Music)
-    calculate(targets.vm1.reg, { days: 'vm1-reg-days', hours: 'vm1-reg-hours', mins: 'vm1-reg-mins', secs: 'vm1-reg-secs' });
-    calculate(targets.vm1.comp, { days: 'vm1-comp-days', hours: 'vm1-comp-hours', mins: 'vm1-comp-mins', secs: 'vm1-comp-secs' });
-
-    // 4. Хмельницький
+    // 1. Хмельницький
     calculate(targets.tc2.reg, { days: 'tc2-reg-days', hours: 'tc2-reg-hours', mins: 'tc2-reg-mins', secs: 'tc2-reg-secs' });
     calculate(targets.tc2.comp, { days: 'tc2-comp-days', hours: 'tc2-comp-hours', mins: 'tc2-comp-mins', secs: 'tc2-comp-secs' });
 
-    // 5. Полтава (Dance)
+    // 2. Полтава (Dance)
     calculate(targets.vda.reg, { days: 'vda-reg-days', hours: 'vda-reg-hours', mins: 'vda-reg-mins', secs: 'vda-reg-secs' });
     calculate(targets.vda.comp, { days: 'vda-comp-days', hours: 'vda-comp-hours', mins: 'vda-comp-mins', secs: 'vda-comp-secs' });
 
-    // 6. Полтава (Music)
+    // 3. Полтава (Music)
     calculate(targets.vmu.reg, { days: 'vmu-reg-days', hours: 'vmu-reg-hours', mins: 'vmu-reg-mins', secs: 'vmu-reg-secs' });
-    calculate(targets.vmu.comp, { days: 'vmu-comp-days', hours: 'vmu-comp-hours', mins: 'vmu-comp-mins', secs: 'vmu-comp-secs' });
+    calculate(targets.vmu.comp, { days: 'vmu-comp-hours', hours: 'vmu-comp-hours', mins: 'vmu-comp-mins', secs: 'vmu-comp-secs' });
 
-    // 7. Полтава (Dreams)
+    // 4. Полтава (Dreams)
     calculate(targets.dg.reg, { days: 'dg-reg-days', hours: 'dg-reg-hours', mins: 'dg-reg-mins', secs: 'dg-reg-secs' });
     calculate(targets.dg.comp, { days: 'dg-comp-days', hours: 'dg-comp-hours', mins: 'dg-comp-mins', secs: 'dg-comp-secs' });
 
-    // 8. Кременчук
+    // 5. Кременчук
     calculate(targets.tc3.reg, { days: 'tc3-reg-days', hours: 'tc3-reg-hours', mins: 'tc3-reg-mins', secs: 'tc3-reg-secs' });
     calculate(targets.tc3.comp, { days: 'tc3-comp-days', hours: 'tc3-comp-hours', mins: 'tc3-comp-mins', secs: 'tc3-comp-secs' });
   }, 1000);
