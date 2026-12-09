@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Art Shift</title>
-<title>TALENTED COUNTRY 2026 / РІВНЕ</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 <style>
 /* === Кольорова палітра === */
@@ -129,7 +128,7 @@ box-shadow: 0 0 15px rgba(0, 242, 255, 0.05);
 display: flex;
 flex-direction: column;
 justify-content: space-between;
-min-height: 420px; /* Висота адаптована під нові елементи */
+min-height: 420px;
 backdrop-filter: blur(5px);
 }
 
@@ -165,10 +164,19 @@ line-height: 1.3;
 margin-bottom: 8px;
 }
 
+.fest-charity {
+font-size: 0.65rem;
+font-weight: bold;
+color: #fde68a;
+text-transform: uppercase;
+letter-spacing: 0.5px;
+margin-bottom: 8px;
+}
+
 .fest-date {
 font-size: 0.75rem;
 font-weight: 500;
-color: #ffffff; /* Білий колір для дати */
+color: #ffffff;
 margin-bottom: 2px;
 }
 
@@ -263,11 +271,83 @@ color: #fff;
 margin-top: 1px;
 }
 
-/* Альтернативні стилі фіолетового таймера для естетики (наприклад, для парних фестивалів) */
+/* Альтернативні стилі фіолетового таймера для парних фестивалів */
 .fest-box:nth-child(even) .fest-timer-unit {
 background: rgba(112, 0, 255, 0.07);
 color: #cc99ff;
 border: 1px solid var(--secondary-color);
+}
+
+/* === НОВОРІЧНИЙ СТИЛЬ ДЛЯ CHRISTMAS TIME 2026 === */
+.fest-box.christmas-box {
+background: linear-gradient(145deg, rgba(14, 59, 32, 0.92), rgba(138, 17, 34, 0.9));
+border: 1px solid #ffd700;
+box-shadow: 0 0 20px rgba(220, 38, 38, 0.35), inset 0 0 15px rgba(22, 163, 74, 0.3);
+position: relative;
+overflow: hidden;
+}
+
+.fest-box.christmas-box::before {
+content: "❄";
+position: absolute;
+top: 6px;
+right: 10px;
+font-size: 1.2rem;
+color: rgba(255, 255, 255, 0.65);
+text-shadow: 0 0 8px #ffd700;
+}
+
+.fest-box.christmas-box:hover {
+background: linear-gradient(145deg, rgba(20, 83, 45, 0.96), rgba(168, 24, 44, 0.95));
+border-color: #fff2a6;
+box-shadow: 0 0 28px rgba(255, 215, 0, 0.55);
+}
+
+.fest-box.christmas-box .fest-title {
+color: #ffd700;
+text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+}
+
+.fest-box.christmas-box:hover .fest-title {
+color: #ffffff;
+text-shadow: 0 0 12px #ffd700;
+}
+
+.fest-box.christmas-box .fest-desc {
+color: #f3f4f6;
+}
+
+.fest-box.christmas-box .fest-city {
+color: #4ade80;
+text-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
+}
+
+.fest-box.christmas-box .fest-pdf-btn {
+color: #ffd700;
+border: 1px solid #ffd700;
+background: rgba(185, 28, 28, 0.45);
+box-shadow: 0 0 10px rgba(255, 215, 0, 0.25);
+}
+
+.fest-box.christmas-box .fest-pdf-btn:hover {
+background: #dc2626;
+color: #ffffff;
+border-color: #ffffff;
+box-shadow: 0 0 15px rgba(220, 38, 38, 0.8);
+}
+
+.fest-box.christmas-box .fest-timer-section {
+border-top: 1px dashed rgba(255, 215, 0, 0.4);
+}
+
+.fest-box.christmas-box .fest-timer-label {
+color: #fde68a;
+}
+
+.fest-box.christmas-box .fest-timer-unit {
+background: rgba(153, 27, 27, 0.6);
+color: #ffd700;
+border: 1px solid #22c55e;
 }
 
 /* === Кнопки === */
@@ -487,37 +567,64 @@ body { padding-top: 110px; }
 <h1 class="main-title">Art <span>Shift</span></h1>
 <p class="subtitle">Мистецький простір</p>
 
-<!-- П'ять колонок фестивалів з індивідуальними таймерами та кнопками завантаження положень -->
 <div class="festivals-container">
 
-  <!-- ФЕСТИВАЛЬ (Полтава Dreams) -->
+  <!-- 0. CHRISTMAS TIME 2026 (ONLINE) -->
+  <div class="fest-box christmas-box">
+    <div>
+      <div class="fest-title">CHRISTMAS TIME – 2026</div>
+      <div class="fest-desc">Міжнародний конкурс мистецтв</div>
+      <div class="fest-charity">Благодійна ініціатива ART SHIFT</div>
+      <div class="fest-date">25.12.2026</div>
+      <div class="fest-city">ONLINE</div>
+      <a href="CHRISTMAS TIME.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="ct26-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="ct26-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="ct26-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="ct26-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="ct26-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="ct26-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="ct26-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="ct26-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. DREAMS’ GLOW (Хмельницький) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">DREAMS’ GLOW FEST</div>
       <div class="fest-desc">Міжнародний різножанровий фестиваль-конкурс мистецтв</div>
-      <div class="fest-date">28.11.2026</div>
-      <div class="fest-city">м. Полтава</div>
+      <div class="fest-date">06.02.2027</div>
+      <div class="fest-city">м. Хмельницький</div>
       <a href="DREAMS’ GLOW.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
     </div>
     <div class="fest-timer-section">
       <p class="fest-timer-label">Кінець реєстрації</p>
       <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="dg-reg-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="dg-reg-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="dg-reg-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="dg-reg-secs">00</span><small>сек</small></div>
+        <div class="fest-timer-unit"><span id="dg1-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="dg1-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="dg1-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="dg1-reg-secs">00</span><small>сек</small></div>
       </div>
       <p class="fest-timer-label">До конкурсу</p>
       <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="dg-comp-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="dg-comp-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="dg-comp-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="dg-comp-secs">00</span><small>сек</small></div>
+        <div class="fest-timer-unit"><span id="dg1-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="dg1-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="dg1-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="dg1-comp-secs">00</span><small>сек</small></div>
       </div>
     </div>
   </div>
 
-  <!-- ФЕСТИВАЛЬ (Кременчук) -->
+  <!-- 2. TALENTED COUNTRY (Кременчук) -->
   <div class="fest-box">
     <div>
       <div class="fest-title">TALENTED COUNTRY FEST</div>
@@ -529,17 +636,341 @@ body { padding-top: 110px; }
     <div class="fest-timer-section">
       <p class="fest-timer-label">Кінець реєстрації</p>
       <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="tc3-reg-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="tc3-reg-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="tc3-reg-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="tc3-reg-secs">00</span><small>сек</small></div>
+        <div class="fest-timer-unit"><span id="tc1-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="tc1-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="tc1-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="tc1-reg-secs">00</span><small>сек</small></div>
       </div>
       <p class="fest-timer-label">До конкурсу</p>
       <div class="fest-timer-display">
-        <div class="fest-timer-unit"><span id="tc3-comp-days">00</span><small>дн</small></div>
-        <div class="fest-timer-unit"><span id="tc3-comp-hours">00</span><small>год</small></div>
-        <div class="fest-timer-unit"><span id="tc3-comp-mins">00</span><small>хв</small></div>
-        <div class="fest-timer-unit"><span id="tc3-comp-secs">00</span><small>сек</small></div>
+        <div class="fest-timer-unit"><span id="tc1-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="tc1-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="tc1-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="tc1-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. VIVA DANCE (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA DANCE FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс хореографічного мистецтва</div>
+      <div class="fest-date">27.02.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd1-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd1-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd1-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd1-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd1-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd1-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd1-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd1-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. VIVA MUSIC (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA MUSIC FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс музичного мистецтва</div>
+      <div class="fest-date">28.02.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="VIVA MUSIC.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm1-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm1-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm1-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm1-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm1-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm1-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm1-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm1-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. VIVA DANCE (Дніпро) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA DANCE FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс хореографічного мистецтва</div>
+      <div class="fest-date">13.03.2027</div>
+      <div class="fest-city">м. Дніпро</div>
+      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd2-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd2-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd2-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd2-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd2-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd2-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd2-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd2-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. VIVA MUSIC (Дніпро) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA MUSIC FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс музичного мистецтва</div>
+      <div class="fest-date">13.03.2027</div>
+      <div class="fest-city">м. Дніпро</div>
+      <a href="VIVA MUSIC.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm2-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm2-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm2-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm2-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm2-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm2-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm2-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm2-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. DREAMS’ GLOW (Дніпро) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">DREAMS’ GLOW FEST</div>
+      <div class="fest-desc">Міжнародний різножанровий фестиваль-конкурс мистецтв</div>
+      <div class="fest-date">20.03.2027</div>
+      <div class="fest-city">м. Дніпро</div>
+      <a href="DREAMS’ GLOW.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="dg2-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="dg2-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="dg2-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="dg2-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="dg2-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="dg2-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="dg2-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="dg2-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. VIVA DANCE (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA DANCE FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс хореографічного мистецтва</div>
+      <div class="fest-date">03.04.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd3-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd3-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd3-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd3-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd3-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd3-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd3-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd3-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. VIVA DANCE (Черкаси) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA DANCE FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс хореографічного мистецтва</div>
+      <div class="fest-date">10.04.2027</div>
+      <div class="fest-city">м. Черкаси</div>
+      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd4-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd4-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd4-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd4-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd4-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd4-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd4-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd4-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10. VIVA MUSIC (Черкаси) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">VIVA MUSIC FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс музичного мистецтва</div>
+      <div class="fest-date">10.04.2027</div>
+      <div class="fest-city">м. Черкаси</div>
+      <a href="VIVA MUSIC.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm3-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm3-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm3-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm3-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm3-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm3-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm3-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm3-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11. TALENTED COUNTRY (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">TALENTED COUNTRY FEST</div>
+      <div class="fest-desc">Всеукраїнський різножанровий фестиваль-конкурс мистецтв</div>
+      <div class="fest-date">17.04.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="TALENTED COUNTRY.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="tc2-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="tc2-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="tc2-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="tc2-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="tc2-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="tc2-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="tc2-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="tc2-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. ФІНАЛ VIVA DANCE (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">ФІНАЛ VIVA DANCE FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс хореографічного мистецтва</div>
+      <div class="fest-date">22.05.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="VIVA DANCE.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd5-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd5-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd5-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd5-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vd5-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vd5-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vd5-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vd5-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 13. ФІНАЛ VIVA MUSIC (Полтава) -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">ФІНАЛ VIVA MUSIC FEST</div>
+      <div class="fest-desc">Міжнародний фестиваль-конкурс музичного мистецтва</div>
+      <div class="fest-date">05.06.2027</div>
+      <div class="fest-city">м. Полтава</div>
+      <a href="VIVA MUSIC.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm4-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm4-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm4-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm4-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="vm4-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="vm4-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="vm4-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="vm4-comp-secs">00</span><small>сек</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 14. NEWS FESTIVAL -->
+  <div class="fest-box">
+    <div>
+      <div class="fest-title">NEWS FESTIVAL</div>
+      <div class="fest-desc">Міжнародний різножанровий фестиваль-конкурс мистецтв</div>
+      <div class="fest-date">19.06.2027</div>
+      <div class="fest-city">&nbsp;</div>
+      <a href="NEWS FESTIVAL.pdf" class="fest-pdf-btn" target="_blank">ПОЛОЖЕННЯ (СКАЧАТИ PDF)</a>
+    </div>
+    <div class="fest-timer-section">
+      <p class="fest-timer-label">Кінець реєстрації</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="nf1-reg-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="nf1-reg-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="nf1-reg-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="nf1-reg-secs">00</span><small>сек</small></div>
+      </div>
+      <p class="fest-timer-label">До конкурсу</p>
+      <div class="fest-timer-display">
+        <div class="fest-timer-unit"><span id="nf1-comp-days">00</span><small>дн</small></div>
+        <div class="fest-timer-unit"><span id="nf1-comp-hours">00</span><small>год</small></div>
+        <div class="fest-timer-unit"><span id="nf1-comp-mins">00</span><small>хв</small></div>
+        <div class="fest-timer-unit"><span id="nf1-comp-secs">00</span><small>сек</small></div>
       </div>
     </div>
   </div>
@@ -557,18 +988,29 @@ body { padding-top: 110px; }
 
 <div class="form-group">
 <label>Оберіть конкурс</label>
-<select name="Оберіть конкурс" required>
+<select name="Оберіть конкурс" id="contestSelect" required onchange="updateGenresByContest()">
 <option value="">-- ОБЕРІТЬ --</option>
-
-<option value="DREAMS’ GLOW FEST / 28.11.2026 / м. Полтава">DREAMS’ GLOW FEST / 28.11.2026 / м. Полтава</option>
-
+<option value="CHRISTMAS TIME – 2026 / 25.12.2026 / ONLINE">CHRISTMAS TIME – 2026 / 25.12.2026 / ONLINE</option>
+<option value="DREAMS’ GLOW FEST / 06.02.2027 / м. Хмельницький">DREAMS’ GLOW FEST / 06.02.2027 / м. Хмельницький</option>
 <option value="TALENTED COUNTRY FEST / 13.02.2027 / м. Кременчук">TALENTED COUNTRY FEST / 13.02.2027 / м. Кременчук</option>
+<option value="VIVA DANCE FEST / 27.02.2027 / м. Полтава">VIVA DANCE FEST / 27.02.2027 / м. Полтава</option>
+<option value="VIVA MUSIC FEST / 28.02.2027 / м. Полтава">VIVA MUSIC FEST / 28.02.2027 / м. Полтава</option>
+<option value="VIVA DANCE FEST / 13.03.2027 / м. Дніпро">VIVA DANCE FEST / 13.03.2027 / м. Дніпро</option>
+<option value="VIVA MUSIC FEST / 13.03.2027 / м. Дніпро">VIVA MUSIC FEST / 13.03.2027 / м. Дніпро</option>
+<option value="DREAMS’ GLOW FEST / 20.03.2027 / м. Дніпро">DREAMS’ GLOW FEST / 20.03.2027 / м. Дніпро</option>
+<option value="VIVA DANCE FEST / 03.04.2027 / м. Полтава">VIVA DANCE FEST / 03.04.2027 / м. Полтава</option>
+<option value="VIVA DANCE FEST / 10.04.2027 / м. Черкаси">VIVA DANCE FEST / 10.04.2027 / м. Черкаси</option>
+<option value="VIVA MUSIC FEST / 10.04.2027 / м. Черкаси">VIVA MUSIC FEST / 10.04.2027 / м. Черкаси</option>
+<option value="TALENTED COUNTRY FEST / 17.04.2027 / м. Полтава">TALENTED COUNTRY FEST / 17.04.2027 / м. Полтава</option>
+<option value="ФІНАЛ VIVA DANCE FEST / 22.05.2027 / м. Полтава">ФІНАЛ VIVA DANCE FEST / 22.05.2027 / м. Полтава</option>
+<option value="ФІНАЛ VIVA MUSIC FEST / 05.06.2027 / м. Полтава">ФІНАЛ VIVA MUSIC FEST / 05.06.2027 / м. Полтава</option>
+<option value="NEWS FESTIVAL / 19.06.2027">NEWS FESTIVAL / 19.06.2027</option>
 </select>
 </div>
 
 <div class="form-group">
 <label>Форма участі</label>
-<select name="Форма участі" required>
+<select name="Форма участі" id="participationSelect" required>
 <option value="">-- ОБЕРІТЬ --</option>
 <option value="Очна">ОЧНА</option>
 <option value="ДИСТАНЦІЙНА">ДИСТАНЦІЙНА</option>
@@ -700,7 +1142,7 @@ body { padding-top: 110px; }
 <p class="consent-text">Надсилаючи заявку, учасник погоджується з усіма пунктами положення, обробкою даних та умовами публічної оферти.</p>
 
 <div class="form-actions">
-<input type="hidden" name="_subject" value="НОВА ЗАЯВКА - TC 2026">
+<input type="hidden" name="_subject" value="НОВА ЗАЯВКА - ART SHIFT">
 <button type="submit" class="btn-submit">НАДІСЛАТИ ЗАЯВКУ</button>
 </div>
 </form>
@@ -718,35 +1160,34 @@ body { padding-top: 110px; }
 </footer>
 
 <script>
-// ДИНАМІЧНІ НОМІНАЦІЇ (ТЕПЕР ВЕЛИКИМИ БУКВАМИ)
-
+// ДИНАМІЧНІ НОМІНАЦІЇ (ВЕЛИКИМИ БУКВАМИ)
 const nomsData = {
   "хореографія": [
-   "КЛАСИЧНИЙ ТАНЕЦЬ",
-"CONTEMPORARY",
-"MODERN",
-"JAZZ DANCE",
-"ЕСТРАДНИЙ ТАНЕЦЬ",
-"НАРОДНИЙ ТАНЕЦЬ",
-"СТИЛІЗОВАНИЙ НАРОДНИЙ ТАНЕЦЬ",
-"УКРАЇНСЬКИЙ НАРОДНИЙ ТАНЕЦЬ",
-"ТАНЦІ НАРОДІВ СВІТУ",
-"БАЛЬНИЙ ТАНЕЦЬ",
-"СХІДНИЙ ТАНЕЦЬ",
-"АКРОБАТИЧНИЙ ТАНЕЦЬ",
-"ТЕАТР ТАНЦЮ",
-"АВТОРСЬКА ХОРЕОГРАФІЯ",
-"ЕКСПЕРИМЕНТАЛЬНА ХОРЕОГРАФІЯ",
-"ПАТРІОТИЧНА ХОРЕОГРАФІЧНА КОМПОЗИЦІЯ",
-"STREET DANCE",
-"HIP-HOP",
-"BREAK DANCE",
-"JAZZ-FUNK",
-"HIGH HEELS",
-"VOGUE",
-"DANCEHALL",
-"SHOW DANCE",
-"FREE DANCE (вільна танцювальна композиція)"
+    "КЛАСИЧНИЙ ТАНЕЦЬ",
+    "CONTEMPORARY",
+    "MODERN",
+    "JAZZ DANCE",
+    "ЕСТРАДНИЙ ТАНЕЦЬ",
+    "НАРОДНИЙ ТАНЕЦЬ",
+    "СТИЛІЗОВАНИЙ НАРОДНИЙ ТАНЕЦЬ",
+    "УКРАЇНСКИЙ НАРОДНИЙ ТАНЕЦЬ",
+    "ТАНЦІ НАРОДІВ СВІТУ",
+    "БАЛЬНИЙ ТАНЕЦЬ",
+    "СХІДНИЙ ТАНЕЦЬ",
+    "АКРОБАТИЧНИЙ ТАНЕЦЬ",
+    "ТЕАТР ТАНЦЮ",
+    "АВТОРСЬКА ХОРЕОГРАФІЯ",
+    "ЕКСПЕРИМЕНТАЛЬНА ХОРЕОГРАФІЯ",
+    "ПАТРІОТИЧНА ХОРЕОГРАФІЧНА КОМПОЗИЦІЯ",
+    "STREET DANCE",
+    "HIP-HOP",
+    "BREAK DANCE",
+    "JAZZ-FUNK",
+    "HIGH HEELS",
+    "VOGUE",
+    "DANCEHALL",
+    "SHOW DANCE",
+    "FREE DANCE (вільна танцювальна композиція)"
   ],
 
   "вокал": [
@@ -808,38 +1249,153 @@ const nomsData = {
     "-"
   ]
 };
-function updateNominations() {
-const genre = document.getElementById('genreSelect').value;
-const nomSelect = document.getElementById('nominationSelect');
 
-nomSelect.innerHTML = '<option value="">-- ОБЕРІТЬ НОМІНАЦІЮ --</option>';
+const allGenresList = [
+  { value: "хореографія", label: "ХОРЕОГРАФІЯ" },
+  { value: "вокал", label: "ВОКАЛ" },
+  { value: "ХОРОВЕ МИСТЕЦТВО", label: "ХОРОВЕ МИСТЕЦТВО" },
+  { value: "Інструментальне мистецтво", label: "ІНСТРУМЕНТАЛЬНЕ МИСТЕЦТВО" },
+  { value: "ТЕАТРАЛЬНЕ МИСТЕЦТВО", label: "ТЕАТРАЛЬНЕ МИСТЕЦТВО" },
+  { value: "ТЕАТР МОД", label: "ТЕАТР МОД" },
+  { value: "ЦИРКОВЕ МИСТЕЦТВО", label: "ЦИРКОВЕ МИСТЕЦТВО" },
+  { value: "ДЕКОРАТИВНО-ПРИКЛАДНЕ МИСТЕЦТВО", label: "ДЕКОРАТИВНО-ПРИКЛАДНЕ МИСТЕЦТВО" },
+  { value: "ОБРАЗОТВОРЧЕ МИСТЕЦТВО", label: "ОБРАЗОТВОРЧЕ МИСТЕЦТВО" }
+];
 
-if (genre && nomsData[genre]) {
-nomSelect.disabled = false;
-nomsData[genre].forEach(nom => {
-let option = document.createElement('option');
-option.value = nom;
-option.textContent = nom;
-nomSelect.appendChild(option);
-});
-} else {
-nomSelect.disabled = true;
-nomSelect.innerHTML = '<option value="">-- СПОЧАТКУ ОБЕРІТЬ ЖАНР --</option>';
+// ФІЛЬТРАЦІЯ ЖАНРІВ ЗА ОБРАНИМ КОНКУРСОМ
+function updateGenresByContest() {
+  const contest = document.getElementById('contestSelect').value;
+  const genreSelect = document.getElementById('genreSelect');
+  const participationSelect = document.getElementById('participationSelect');
+
+  // Автовибір дистанційної форми для ONLINE конкурсу
+  if (contest.includes("ONLINE")) {
+    participationSelect.value = "ДИСТАНЦІЙНА";
+  }
+
+  let allowedGenres = allGenresList;
+
+  if (contest.includes("VIVA DANCE")) {
+    allowedGenres = allGenresList.filter(g => g.value === "хореографія");
+  } else if (contest.includes("VIVA MUSIC")) {
+    allowedGenres = allGenresList.filter(g =>
+      ["вокал", "ХОРОВЕ МИСТЕЦТВО", "Інструментальне мистецтво"].includes(g.value)
+    );
+  }
+
+  genreSelect.innerHTML = '<option value="">-- ОБЕРІТЬ --</option>';
+  allowedGenres.forEach(g => {
+    const option = document.createElement('option');
+    option.value = g.value;
+    option.textContent = g.label;
+    genreSelect.appendChild(option);
+  });
+
+  // Якщо доступний лише 1 жанр (як у VIVA DANCE), обираємо його автоматично
+  if (allowedGenres.length === 1) {
+    genreSelect.value = allowedGenres[0].value;
+  }
+
+  updateNominations();
 }
+
+function updateNominations() {
+  const genre = document.getElementById('genreSelect').value;
+  const nomSelect = document.getElementById('nominationSelect');
+
+  nomSelect.innerHTML = '<option value="">-- ОБЕРІТЬ НОМІНАЦІЮ --</option>';
+
+  if (genre && nomsData[genre]) {
+    nomSelect.disabled = false;
+    nomsData[genre].forEach(nom => {
+      let option = document.createElement('option');
+      option.value = nom;
+      option.textContent = nom;
+      nomSelect.appendChild(option);
+    });
+  } else {
+    nomSelect.disabled = true;
+    nomSelect.innerHTML = '<option value="">-- СПОЧАТКУ ОБЕРІТЬ ЖАНР --</option>';
+  }
 }
 
 // ТАЙМЕРИ ДЛЯ ФЕСТИВАЛІВ
 function updateCountdown() {
   const targets = {
-    // 4. DREAMS’ GLOW (Полтава): Реєстрація 21.11.2026, Фест 28.11.2026
-    dg: {
-      reg: new Date("November 21, 2026 23:59:59").getTime(),
-      comp: new Date("November 28, 2026 10:00:00").getTime()
+    // 0. CHRISTMAS TIME – 2026 (ONLINE): Реєстрація 19.12.2026, Фест 25.12.2026
+    ct26: {
+      reg: new Date("December 19, 2026 23:59:59").getTime(),
+      comp: new Date("December 25, 2026 10:00:00").getTime()
     },
-    // 5. TALENTED COUNTRY (Кременчук): Реєстрація 06.02.2027, Фест 13.02.2027
-    tc3: {
+    // 1. DREAMS’ GLOW (Хмельницький): Реєстрація 30.01.2027, Фест 06.02.2027
+    dg1: {
+      reg: new Date("January 30, 2027 23:59:59").getTime(),
+      comp: new Date("February 6, 2027 10:00:00").getTime()
+    },
+    // 2. TALENTED COUNTRY (Кременчук): Реєстрація 06.02.2027, Фест 13.02.2027
+    tc1: {
       reg: new Date("February 6, 2027 23:59:59").getTime(),
       comp: new Date("February 13, 2027 10:00:00").getTime()
+    },
+    // 3. VIVA DANCE (Полтава): Реєстрація 20.02.2027, Фест 27.02.2027
+    vd1: {
+      reg: new Date("February 20, 2027 23:59:59").getTime(),
+      comp: new Date("February 27, 2027 10:00:00").getTime()
+    },
+    // 4. VIVA MUSIC (Полтава): Реєстрація 21.02.2027, Фест 28.02.2027
+    vm1: {
+      reg: new Date("February 21, 2027 23:59:59").getTime(),
+      comp: new Date("February 28, 2027 10:00:00").getTime()
+    },
+    // 5. VIVA DANCE (Дніпро): Реєстрація 06.03.2027, Фест 13.03.2027
+    vd2: {
+      reg: new Date("March 6, 2027 23:59:59").getTime(),
+      comp: new Date("March 13, 2027 10:00:00").getTime()
+    },
+    // 6. VIVA MUSIC (Дніпро): Реєстрація 06.03.2027, Фест 13.03.2027
+    vm2: {
+      reg: new Date("March 6, 2027 23:59:59").getTime(),
+      comp: new Date("March 13, 2027 10:00:00").getTime()
+    },
+    // 7. DREAMS’ GLOW (Дніпро): Реєстрація 13.03.2027, Фест 20.03.2027
+    dg2: {
+      reg: new Date("March 13, 2027 23:59:59").getTime(),
+      comp: new Date("March 20, 2027 10:00:00").getTime()
+    },
+    // 8. VIVA DANCE (Полтава): Реєстрація 27.03.2027, Фест 03.04.2027
+    vd3: {
+      reg: new Date("March 27, 2027 23:59:59").getTime(),
+      comp: new Date("April 3, 2027 10:00:00").getTime()
+    },
+    // 9. VIVA DANCE (Черкаси): Реєстрація 03.04.2027, Фест 10.04.2027
+    vd4: {
+      reg: new Date("April 3, 2027 23:59:59").getTime(),
+      comp: new Date("April 10, 2027 10:00:00").getTime()
+    },
+    // 10. VIVA MUSIC (Черкаси): Реєстрація 03.04.2027, Фест 10.04.2027
+    vm3: {
+      reg: new Date("April 3, 2027 23:59:59").getTime(),
+      comp: new Date("April 10, 2027 10:00:00").getTime()
+    },
+    // 11. TALENTED COUNTRY (Полтава): Реєстрація 10.04.2027, Фест 17.04.2027
+    tc2: {
+      reg: new Date("April 10, 2027 23:59:59").getTime(),
+      comp: new Date("April 17, 2027 10:00:00").getTime()
+    },
+    // 12. ФІНАЛ VIVA DANCE (Полтава): Реєстрація 15.05.2027, Фест 22.05.2027
+    vd5: {
+      reg: new Date("May 15, 2027 23:59:59").getTime(),
+      comp: new Date("May 22, 2027 10:00:00").getTime()
+    },
+    // 13. ФІНАЛ VIVA MUSIC (Полтава): Реєстрація 29.05.2027, Фест 05.06.2027
+    vm4: {
+      reg: new Date("May 29, 2027 23:59:59").getTime(),
+      comp: new Date("June 5, 2027 10:00:00").getTime()
+    },
+    // 14. NEWS FESTIVAL: Реєстрація 12.06.2027, Фест 19.06.2027
+    nf1: {
+      reg: new Date("June 12, 2027 23:59:59").getTime(),
+      comp: new Date("June 19, 2027 10:00:00").getTime()
     }
   };
 
@@ -863,13 +1419,20 @@ function updateCountdown() {
   }
 
   setInterval(() => {
-    // 4. Полтава (Dreams)
-    calculate(targets.dg.reg, { days: 'dg-reg-days', hours: 'dg-reg-hours', mins: 'dg-reg-mins', secs: 'dg-reg-secs' });
-    calculate(targets.dg.comp, { days: 'dg-comp-days', hours: 'dg-comp-hours', mins: 'dg-comp-mins', secs: 'dg-comp-secs' });
-
-    // 5. Кременчук
-    calculate(targets.tc3.reg, { days: 'tc3-reg-days', hours: 'tc3-reg-hours', mins: 'tc3-reg-mins', secs: 'tc3-reg-secs' });
-    calculate(targets.tc3.comp, { days: 'tc3-comp-days', hours: 'tc3-comp-hours', mins: 'tc3-comp-mins', secs: 'tc3-comp-secs' });
+    Object.keys(targets).forEach(key => {
+      calculate(targets[key].reg, {
+        days: `${key}-reg-days`,
+        hours: `${key}-reg-hours`,
+        mins: `${key}-reg-mins`,
+        secs: `${key}-reg-secs`
+      });
+      calculate(targets[key].comp, {
+        days: `${key}-comp-days`,
+        hours: `${key}-comp-hours`,
+        mins: `${key}-comp-mins`,
+        secs: `${key}-comp-secs`
+      });
+    });
   }, 1000);
 }
 
